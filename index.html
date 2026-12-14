@@ -115,7 +115,7 @@ section{padding:96px 0}
 .card-info h3{font-size:1.45rem;font-weight:700}
 .card-info small{opacity:.75}
 .preco .de{font-size:.72em;font-weight:500;opacity:.6;color:var(--marrom)}
-.card-pe{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
+.card-pe{display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
 .preco{font-family:"Fraunces",serif;font-weight:800;font-size:1.35rem;color:var(--ferrugem)}
 .ver{font-weight:700;font-size:.9rem;border-bottom:2px solid var(--mostarda)}
 
@@ -362,25 +362,25 @@ footer p{margin:10px 0 24px}
 const INSTAGRAM = "fuxicandoarteuai";
 
 const PRODUTOS = [
-  { id:"uai-verde-agua", nome:"Uai verde-água", cat:"Plaquinhas", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"uai-verde-agua.jpg",
+  { id:"uai-verde-agua", nome:"Uai verde-água", cat:"Bordado", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"uai-verde-agua.jpg",
     historia:"Uai, em ponto cruz verde-água na madeira. A palavra que resolve qualquer conversa, pra ficar na estante ou na mesa.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
-  { id:"uai-menta", nome:"Uai verde-menta", cat:"Plaquinhas", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"uai-menta.jpg",
+  { id:"uai-menta", nome:"Uai verde-menta", cat:"Bordado", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"uai-menta.jpg",
     historia:"Uai, em ponto cruz num verde-menta clarinho, bem delicado na madeira.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
-  { id:"oxe", nome:"Oxe!", cat:"Plaquinhas", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"oxe.jpg",
+  { id:"oxe", nome:"Oxe!", cat:"Bordado", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"oxe.jpg",
     historia:"Time uai ou time oxe? Oxe! em ponto cruz roxo na madeira, pra quem é dos dois times.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
-  { id:"saudade-azul", nome:"Saudade azul", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-azul.jpg",
+  { id:"saudade-azul", nome:"Saudade azul", cat:"Bordado", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-azul.jpg",
     historia:"A palavra mais brasileira que existe, em ponto cruz azul na madeira.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
-  { id:"saudade-cru", nome:"Saudade cru", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-cru.jpg",
+  { id:"saudade-cru", nome:"Saudade cru", cat:"Bordado", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-cru.jpg",
     historia:"Saudade em ponto cruz na linha cru, que fica um charme no tom avermelhado da madeira.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
-  { id:"arreda", nome:"Arreda!", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"arreda.jpg",
+  { id:"arreda", nome:"Arreda!", cat:"Bordado", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"arreda.jpg",
     historia:"Arreda! em letra cursiva bordada em roxo na madeira. Mineirês puro.",
     ficha:{Técnica:"Bordado em letra cursiva na madeira", Prazo:"Pronta entrega"} },
-  { id:"let-it-be", nome:"Let it be", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"let-it-be.jpg",
+  { id:"let-it-be", nome:"Let it be", cat:"Bordado", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"let-it-be.jpg",
     historia:"Let it be em letra cursiva bordada em vermelho na madeira.",
     ficha:{Técnica:"Bordado em letra cursiva na madeira", Prazo:"Pronta entrega"} },
   { id:"gal", nome:"Gal Costa", cat:"Bordado", preco:275, tag:"sob encomenda", fundo:"#3E2418", foto:"gal.jpg",
@@ -392,7 +392,7 @@ const PRODUTOS = [
   { id:"belchior", nome:"Belchior", cat:"Bordado", preco:90, tag:"sob encomenda", fundo:"#3E2418", foto:"belchior.jpg",
     historia:"Saudoso Belchior! Traço em ponto atrás, com um verso dele bordado em arco por cima.",
     ficha:{Técnica:"Bordado livre em ponto atrás + aquarela", Suporte:"Bastidor de madeira", Prazo:"A combinar"} },
-  { id:"macrame-pixel", nome:"Macramê Pixel", cat:"Sob encomenda", preco:145, tag:"sob encomenda", fundo:"#3E2418", foto:"macrame-uai.jpg",
+  { id:"macrame-pixel", nome:"Macramê Pixel", cat:"Macramê", preco:145, tag:"sob encomenda", fundo:"#3E2418", foto:"macrame-uai.jpg",
     historia:"Time uai ou time oxe?! Pixel art em macramê com a palavra (ou o desenho) que você quiser. Brasilidade pura de ponta a ponta, entrelaçando em nós cada cantinho.",
     ficha:{Técnica:"Macramê em pixel art", Materiais:"Barbante de algodão e bastão de madeira", Prazo:"A combinar"} },
   { id:"lustre-terracota", nome:"Lustre Terracota", cat:"Macramê", preco:285, tag:"sob encomenda", fundo:"#3E2418", foto:"lustre-terracota.jpg",
@@ -404,10 +404,10 @@ const PRODUTOS = [
   { id:"lustre-cru", nome:"Lustre Cru", cat:"Macramê", preco:265, tag:"sob encomenda", fundo:"#3E2418", foto:"lustre-cru.jpg",
     historia:"Luz! Luz! Luz! ✨ Uma luz com charme deixa o ambiente ainda mais elegante, né?",
     ficha:{Tamanho:"30 cm de diâmetro × 29 cm de altura", Materiais:"Barbante 24 fios 100% algodão, cor cru", Prazo:"A combinar"} },
-  { id:"uai-frances", nome:"Uai em nó francês", cat:"Sob encomenda", preco:175, tag:"sob encomenda", fundo:"#3E2418", foto:"uai-frances.jpg",
+  { id:"uai-frances", nome:"Uai em nó francês", cat:"Bordado", preco:175, tag:"sob encomenda", fundo:"#3E2418", foto:"uai-frances.jpg",
     historia:"E essas cores?! E esse degradê?! E essa textura?! Aôôô trem bunito, sô! Todo em nó francês, no degradê que você escolher.",
     ficha:{Tamanho:"Bastidor de madeira de 16 cm", Técnica:"Nó francês em degradê", Prazo:"A combinar"} },
-  { id:"retrato", nome:"Retrato bordado", cat:"Sob encomenda", preco:null, tag:"sob encomenda", fundo:"#3E2418", foto:"retrato.jpg",
+  { id:"retrato", nome:"Retrato bordado", cat:"Bordado", preco:null, tag:"sob encomenda", fundo:"#3E2418", foto:"retrato.jpg",
     historia:"Você manda a foto e eu transformo em bordado com aquarela. Esse aqui é da Larissa, e olha a paz que esse bordado-foto transmite!",
     ficha:{Técnica:"Bordado livre + aquarela, a partir da sua foto", Tamanho:"A combinar", Prazo:"A combinar"} },
 ];
@@ -522,7 +522,7 @@ const arte = p => p.foto ? `<img class="foto-peca" src="${p.foto}" alt="${p.nome
    ========================================================= */
 const precoHTML = p => (p.precoDe?`<s class="de">${brl(p.precoDe)}</s> `:"")+brl(p.preco);
 const brl = v => v==null ? "a combinar" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:0});
-const cats = ["Tudo",...new Set(PRODUTOS.map(p=>p.cat))];
+const cats = ["Tudo","Pronta entrega","Bordado","Macramê"];
 let filtro="Tudo";
 const elF=document.getElementById("filtros"), elG=document.getElementById("grade");
 
@@ -530,7 +530,7 @@ function renderFiltros(){
   elF.innerHTML=cats.map(c=>`<button class="filtro ${c===filtro?"ativo":""}" data-cat="${c}">${c}</button>`).join("");
 }
 function renderGrade(){
-  const lista=PRODUTOS.filter(p=>filtro==="Tudo"||p.cat===filtro);
+  const lista=PRODUTOS.filter(p=>filtro==="Tudo"||(filtro==="Pronta entrega"?p.tag==="pronta entrega":p.cat===filtro));
   elG.innerHTML=lista.map(p=>`
     <button class="card" data-id="${p.id}">
       <div class="card-img" style="background:${p.fundo}">
