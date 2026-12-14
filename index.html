@@ -653,7 +653,7 @@ function addSacola(id){ga("add_sacolinha",{peca:(PRODUTOS.find(p=>p.id===id)||{}
 function renderSacola(){
   const ids=Object.keys(sacola).filter(id=>sacola[id]>0);
   $("contador").textContent=ids.reduce((s,id)=>s+sacola[id],0);
-  if(!ids.length){$("itens").innerHTML=`<div class="vazio"><p style="font-family:Shrikhand;font-size:1.6rem;color:var(--ferrugem)">tá vazia, sô!</p><p>Bora escolher um trem bão?</p></div>`;}
+  if(!ids.length){$("itens").innerHTML=`<div class="vazio"><p style="font-family:Shrikhand;font-size:1.6rem;color:var(--ferrugem)">tá vazia, sô!</p><p>Escolhe uma peça e ela aparece aqui.</p></div>`;}
   else $("itens").innerHTML=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);return `
     <div class="item">
       <div class="mini" style="background:${p.fundo}">${arte(p)}</div>
