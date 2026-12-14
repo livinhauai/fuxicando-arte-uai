@@ -220,6 +220,15 @@ footer p{margin:10px 0 24px}
 .toast.on{transform:translate(-50%,0);opacity:1}
 .msg-box{width:100%;min-height:110px;border:2px solid var(--marrom);border-radius:14px;padding:10px;font:inherit;font-size:.85rem;background:var(--creme);resize:vertical;display:none}
 .msg-box.on{display:block}
+
+.trilha{background:var(--mostarda);border-top:2px solid var(--marrom)}
+.trilha-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.trilha h2{font-size:clamp(2.4rem,5vw,4rem);margin:16px 0}
+.trilha h2 em{font-family:"Shrikhand",cursive;font-style:normal;font-weight:400;color:var(--ferrugem)}
+.trilha p{font-size:1.1rem;max-width:40ch;margin-bottom:26px}
+.player{border:2px solid var(--marrom);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--marrom);background:var(--marrom);line-height:0}
+.player iframe{display:block;border:0}
+@media (max-width:820px){.trilha-in{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -310,6 +319,21 @@ footer p{margin:10px 0 24px}
       <div class="passo"><h3>Escolhe</h3><p>Fuça o catálogo e põe na sacolinha o que te encheu os olhos.</p></div>
       <div class="passo"><h3>Manda</h3><p>Clica em “fechar no Insta”. A mensagem do pedido já vai prontinha, é só colar na DM.</p></div>
       <div class="passo"><h3>Recebe</h3><p>A gente combina pagamento (Pix) e entrega: retirada em BH ou envio pelos Correios.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRILHA -->
+<section class="trilha" id="trilha">
+  <div class="wrap trilha-in">
+    <div>
+      <span class="selo">♪ trilha do ateliê</span>
+      <h2>Brasil <em>anos 70</em></h2>
+      <p>O que toca aqui enquanto eu bordo e dou nó. Dá o play e fuxica o site com a gente!</p>
+      <a class="btn btn-2" href="https://open.spotify.com/playlist/3mHGct4TkvkdaZfS64gPTC" target="_blank" rel="noopener">Abrir no Spotify ↗</a>
+    </div>
+    <div class="player">
+      <iframe title="Playlist Brasil anos 1970 no Spotify" src="https://open.spotify.com/embed/playlist/3mHGct4TkvkdaZfS64gPTC?utm_source=generator&amp;theme=0" width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </div>
   </div>
 </section>
