@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3Z6R862"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fuxicando arte, uai · bordado e macramê feitos à mão</title>
@@ -607,7 +614,7 @@ function renderGrade(){
       </div>
     </button>`).join("");
 }
-elF.addEventListener("click",e=>{const b=e.target.closest(".filtro");if(!b)return;filtro=b.dataset.cat;renderFiltros();renderGrade();});
+elF.addEventListener("click",e=>{const b=e.target.closest(".filtro");if(!b)return;filtro=b.dataset.cat;ga("filtro",{filtro});renderFiltros();renderGrade();});
 elG.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)abrirModal(c.dataset.id);});
 renderFiltros();renderGrade();
 
@@ -618,6 +625,7 @@ const $=id=>document.getElementById(id);
 let atual=null;
 function abrirModal(id){
   atual=PRODUTOS.find(p=>p.id===id);
+  ga("ver_peca",{peca:atual.nome,categoria:atual.cat,tipo:atual.tag});
   $("mImg").style.background=atual.fundo;
   $("mImg").innerHTML=arte(atual)+(atual.fotos?`<div class="thumbs">${atual.fotos.map((f,i)=>`<button class="thumb${i?"":" on"}" data-f="${f}" aria-label="Ver foto ${i+1}"><img src="${f}" alt=""></button>`).join("")}</div>`:"");
   $("mTag").textContent=atual.esgotado?"esgotou · faço sob encomenda":atual.cat;
@@ -641,7 +649,7 @@ let sacola={};
 try{sacola=JSON.parse(localStorage.getItem("fuxicando-sacola")||"{}")}catch(e){}
 const salvar=()=>{try{localStorage.setItem("fuxicando-sacola",JSON.stringify(sacola))}catch(e){}};
 
-function addSacola(id){sacola[id]=(sacola[id]||0)+1;salvar();renderSacola();toast("Foi pra sacolinha ✨");}
+function addSacola(id){ga("add_sacolinha",{peca:(PRODUTOS.find(p=>p.id===id)||{}).nome});sacola[id]=(sacola[id]||0)+1;salvar();renderSacola();toast("Foi pra sacolinha ✨");}
 function renderSacola(){
   const ids=Object.keys(sacola).filter(id=>sacola[id]>0);
   $("contador").textContent=ids.reduce((s,id)=>s+sacola[id],0);
@@ -668,6 +676,7 @@ function montarMensagem(ids){
   const linhas=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);const q=sacola[id]||1;return `• ${q}x ${p.nome} (${precoTxt(p)})${p.esgotado?" — sob encomenda":""}`;});
   return `Oi, Lívia! Vim pelo site e quero fechar esse pedido:\n${linhas.join("\n")}\n\nMe passa o frete e como pago? 🧡`;
 }
+function ga(n,p){try{gtag("event",n,p||{});}catch(e){}}
 async function mandarDM(texto){
   let copiou=false;
   try{await navigator.clipboard.writeText(texto);copiou=true;}catch(e){}
@@ -678,14 +687,17 @@ async function mandarDM(texto){
 $("fecharPedido").addEventListener("click",()=>{
   const ids=Object.keys(sacola).filter(id=>sacola[id]>0);
   if(!ids.length){toast("Põe alguma peça na sacolinha primeiro ✨");return;}
+  ga("chamar_dm",{origem:"sacolinha",qtd_pecas:ids.length});
   mandarDM(montarMensagem(ids));
 });
 $("mDireto").addEventListener("click",()=>{
-  const p=atual;mandarDM(`Oi, Lívia! Vim pelo site e me apaixonei pela peça “${p.nome}” (${precoTxt(p)})${p.esgotado?" — sei que esgotou, dá pra fazer sob encomenda?":". Ainda tem?"} 🧡`);
+  const p=atual;ga("chamar_dm",{origem:"peca",peca:p.nome});mandarDM(`Oi, Lívia! Vim pelo site e me apaixonei pela peça “${p.nome}” (${precoTxt(p)})${p.esgotado?" — sei que esgotou, dá pra fazer sob encomenda?":". Ainda tem?"} 🧡`);
 });
 
 let tt;function toast(t){$("toast").textContent=t;$("toast").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("toast").classList.remove("on"),2800);}
 renderSacola();
+$("btnEncomenda").addEventListener("click",()=>ga("chamar_dm",{origem:"encomenda"}));
+document.querySelectorAll('a[href*="instagram.com/fuxicandoarteuai"]').forEach(a=>a.addEventListener("click",()=>ga("ir_instagram")));
 
 /* Bandinho: duas andorinhas seguem o cursor enquanto ele voa */
 (function(){
