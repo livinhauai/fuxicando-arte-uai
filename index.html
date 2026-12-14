@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuxicando arte, uai · bordado e macramê feitos à mão</title>
+<meta name="description" content="Bordado livre e macramê feitos à mão em Belo Horizonte. Escolhe sua peça e fecha o pedido pelo Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,100,1;1,9..144,400..900,100,1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#F4E8CF;
+  --papel:#FBF3E2;
+  --marrom:#3E2418;
+  --ferrugem:#B5452A;
+  --laranja:#E0782F;
+  --mostarda:#E2A630;
+  --verde:#607648;
+  --verde-escuro:#475232;
+  --azul:#4F9089;
+  --rosa:#D9826B;
+  --sombra:4px 4px 0 var(--marrom);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"DM Sans",system-ui,sans-serif;
+  color:var(--marrom);
+  background-color:var(--creme);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .24 0 0 0 0 .14 0 0 0 0 .09 0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.02;letter-spacing:-.01em}
+a{color:inherit}
+button{font:inherit}
+/* ---------- cursor de andorinhas ---------- */
+html,body{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cg%20transform%3D%22translate%283%202%29%20scale%28.65%29%20rotate%28-16%2020%2020%29%22%3E%3Cg%20fill%3D%22%23F4E8CF%22%20stroke%3D%22%23F4E8CF%22%20stroke-width%3D%222.8%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%2220%22%20rx%3D%228%22%20ry%3D%223.3%22%20transform%3D%22rotate%2810%2013%2020%29%22/%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%2218.6%22%20r%3D%223.3%22/%3E%0A%3Cpath%20d%3D%22M4%2018%20L0.6%2019.2%20L4.2%2020%20Z%22/%3E%0A%3Cpath%20d%3D%22M11%2018.6%20C15%2011%2023%205%2037%203%20C26%208%2019%2013%2015.5%2020.5%20Z%22/%3E%0A%3Cpath%20d%3D%22M19%2021%20C25%2021.3%2031%2022%2039.5%2024%20C31%2023.4%2026%2023.3%2021.5%2023.4%20C26%2025.6%2031%2029%2036%2034%20C29%2030%2024%2026.5%2018.6%2023.6%20Z%22/%3E%3C/g%3E%3Cg%20fill%3D%22%233E2418%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%2220%22%20rx%3D%228%22%20ry%3D%223.3%22%20transform%3D%22rotate%2810%2013%2020%29%22/%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%2218.6%22%20r%3D%223.3%22/%3E%0A%3Cpath%20d%3D%22M4%2018%20L0.6%2019.2%20L4.2%2020%20Z%22/%3E%0A%3Cpath%20d%3D%22M11%2018.6%20C15%2011%2023%205%2037%203%20C26%208%2019%2013%2015.5%2020.5%20Z%22/%3E%0A%3Cpath%20d%3D%22M19%2021%20C25%2021.3%2031%2022%2039.5%2024%20C31%2023.4%2026%2023.3%2021.5%2023.4%20C26%2025.6%2031%2029%2036%2034%20C29%2030%2024%2026.5%2018.6%2023.6%20Z%22/%3E%3C/g%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2221.6%22%20rx%3D%226.5%22%20ry%3D%221.6%22%20transform%3D%22rotate%2810%2016%2021.6%29%22%20fill%3D%22%23F4E8CF%22/%3E%3Ccircle%20cx%3D%226.4%22%20cy%3D%2220.2%22%20r%3D%222%22%20fill%3D%22%23B5452A%22/%3E%3Ccircle%20cx%3D%226.6%22%20cy%3D%2217.8%22%20r%3D%22.9%22%20fill%3D%22%23F4E8CF%22/%3E%3C/g%3E%3C/svg%3E") 4 18,auto}
+a,button,.card,label,select{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cg%20transform%3D%22translate%283%202%29%20scale%28.65%29%20rotate%28-16%2020%2020%29%22%3E%3Cg%20fill%3D%22%23F4E8CF%22%20stroke%3D%22%23F4E8CF%22%20stroke-width%3D%222.8%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%2220%22%20rx%3D%228%22%20ry%3D%223.3%22%20transform%3D%22rotate%2810%2013%2020%29%22/%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%2218.6%22%20r%3D%223.3%22/%3E%0A%3Cpath%20d%3D%22M4%2018%20L0.6%2019.2%20L4.2%2020%20Z%22/%3E%0A%3Cpath%20d%3D%22M11%2018.6%20C15%2011%2023%205%2037%203%20C26%208%2019%2013%2015.5%2020.5%20Z%22/%3E%0A%3Cpath%20d%3D%22M19%2021%20C25%2021.3%2031%2022%2039.5%2024%20C31%2023.4%2026%2023.3%2021.5%2023.4%20C26%2025.6%2031%2029%2036%2034%20C29%2030%2024%2026.5%2018.6%2023.6%20Z%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23B5452A%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%2220%22%20rx%3D%228%22%20ry%3D%223.3%22%20transform%3D%22rotate%2810%2013%2020%29%22/%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%2218.6%22%20r%3D%223.3%22/%3E%0A%3Cpath%20d%3D%22M4%2018%20L0.6%2019.2%20L4.2%2020%20Z%22/%3E%0A%3Cpath%20d%3D%22M11%2018.6%20C15%2011%2023%205%2037%203%20C26%208%2019%2013%2015.5%2020.5%20Z%22/%3E%0A%3Cpath%20d%3D%22M19%2021%20C25%2021.3%2031%2022%2039.5%2024%20C31%2023.4%2026%2023.3%2021.5%2023.4%20C26%2025.6%2031%2029%2036%2034%20C29%2030%2024%2026.5%2018.6%2023.6%20Z%22/%3E%3C/g%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2221.6%22%20rx%3D%226.5%22%20ry%3D%221.6%22%20transform%3D%22rotate%2810%2016%2021.6%29%22%20fill%3D%22%23F4E8CF%22/%3E%3Ccircle%20cx%3D%226.4%22%20cy%3D%2220.2%22%20r%3D%222%22%20fill%3D%22%23E2A630%22/%3E%3Ccircle%20cx%3D%226.6%22%20cy%3D%2217.8%22%20r%3D%22.9%22%20fill%3D%22%23F4E8CF%22/%3E%3C/g%3E%3C/svg%3E") 4 18,pointer}
+
+
+/* ---------- topo ---------- */
+.faixa-topo{height:10px;background:linear-gradient(to bottom,var(--mostarda) 0 25%,var(--laranja) 25% 50%,var(--ferrugem) 50% 75%,var(--marrom) 75%)}
+header{position:sticky;top:0;z-index:20;background:var(--creme);border-bottom:2px solid var(--marrom)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1160px;margin:0 auto}
+.logo{font-family:"Shrikhand",cursive;font-size:1.55rem;color:var(--ferrugem);text-decoration:none;line-height:1;white-space:nowrap}
+.logo span{color:var(--marrom)}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:500}
+.nav ul a{text-decoration:none;position:relative}
+.nav ul a:hover{color:var(--ferrugem)}
+.btn-sacola{display:flex;align-items:center;gap:8px;background:var(--marrom);color:var(--creme);border:none;border-radius:999px;padding:10px 18px;font-weight:700}
+.btn-sacola b{background:var(--mostarda);color:var(--marrom);border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:.85rem}
+@media (max-width:820px){.nav ul{display:none}.logo{font-size:1.25rem}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:2px solid var(--marrom);background:var(--verde)}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:560px;position:relative;z-index:2}
+.hero-txt{padding:72px 0}
+.selo{display:inline-block;font-family:"DM Sans";font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;background:var(--creme);border:2px solid var(--marrom);border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.hero h1{font-size:clamp(3rem,7.5vw,6.2rem);color:var(--creme);font-weight:800;text-shadow:5px 5px 0 var(--marrom)}
+.hero h1 em{font-family:"Shrikhand",cursive;font-style:normal;color:var(--mostarda);font-weight:400}
+.hero p{font-size:1.2rem;color:var(--creme);max-width:30ch;margin:22px 0 32px;font-weight:500}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;border:2px solid var(--marrom);border-radius:999px;padding:14px 24px;box-shadow:var(--sombra);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--marrom)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--marrom)}
+.btn-1{background:var(--mostarda);color:var(--marrom)}
+.btn-2{background:var(--creme);color:var(--marrom)}
+.listras{position:absolute;right:-40px;bottom:-10px;width:min(62vw,720px);z-index:1}
+.hero-bastidor{position:relative;z-index:3;justify-self:center;width:min(100%,380px);filter:drop-shadow(8px 10px 0 rgba(62,36,24,.55));animation:balanca 6s ease-in-out infinite;transform-origin:50% 0}
+@keyframes balanca{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@media (max-width:820px){
+  .hero-in{grid-template-columns:1fr;min-height:auto}
+  .hero-txt{padding:56px 0 8px}
+  .hero-bastidor{width:240px;margin-bottom:60px}
+  .listras{width:110vw;right:-30vw;opacity:.9}
+}
+
+/* ---------- letreiro ---------- */
+.letreiro{background:var(--ferrugem);color:var(--creme);border-bottom:2px solid var(--marrom);overflow:hidden;white-space:nowrap;padding:12px 0;font-family:"Shrikhand",cursive;font-size:1.25rem}
+.letreiro div{display:inline-block;animation:corre 28s linear infinite}
+.letreiro span{margin:0 18px}
+.letreiro .estrela{display:inline-block;vertical-align:middle}
+.mini-andorinha{height:1.05em;width:auto;display:block;filter:drop-shadow(0 0 1px rgba(244,232,207,.9))}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* ---------- seções ---------- */
+section{padding:96px 0}
+.titulo-sec{display:flex;align-items:end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.titulo-sec h2{font-size:clamp(2.4rem,5vw,4rem);font-weight:800}
+.titulo-sec h2 em{font-family:"Shrikhand",cursive;font-style:normal;font-weight:400;color:var(--ferrugem)}
+.titulo-sec p{max-width:42ch;font-size:1.05rem}
+
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.filtro{background:transparent;border:2px solid var(--marrom);border-radius:999px;padding:8px 18px;font-weight:700;color:var(--marrom)}
+.filtro.ativo{background:var(--marrom);color:var(--creme)}
+
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px}
+.card{background:var(--papel);border:2px solid var(--marrom);border-radius:22px;overflow:hidden;box-shadow:6px 6px 0 var(--marrom);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;text-align:left;padding:0;color:inherit}
+.card:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:9px 9px 0 var(--marrom)}
+.card-img{aspect-ratio:1;display:grid;place-items:center;border-bottom:2px solid var(--marrom);position:relative}
+.card-img svg{width:78%;height:78%}
+.foto-peca{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card-img .tag{z-index:1}
+.modal-img,.item .mini{position:relative;overflow:hidden}
+.tag{position:absolute;top:14px;left:14px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--creme);border:2px solid var(--marrom);border-radius:999px;padding:4px 10px}
+.tag.esgotado{background:var(--marrom);color:var(--creme)}
+.card-info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-info h3{font-size:1.45rem;font-weight:700}
+.card-info small{opacity:.75}
+.preco .de{font-size:.72em;font-weight:500;opacity:.6;color:var(--marrom)}
+.card-pe{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
+.preco{font-family:"Fraunces",serif;font-weight:800;font-size:1.35rem;color:var(--ferrugem)}
+.ver{font-weight:700;font-size:.9rem;border-bottom:2px solid var(--mostarda)}
+
+/* ---------- como comprar ---------- */
+.como{background:var(--mostarda);border-block:2px solid var(--marrom)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:p}
+.passo{background:var(--creme);border:2px solid var(--marrom);border-radius:22px;padding:34px 28px 30px;box-shadow:var(--sombra);position:relative}
+.passo::before{counter-increment:p;content:counter(p);font-family:"Shrikhand",cursive;font-size:3.6rem;line-height:1;color:var(--ferrugem);display:block;margin-bottom:12px;text-shadow:3px 3px 0 var(--marrom)}
+.passo h3{font-size:1.5rem;margin-bottom:8px}
+@media (max-width:820px){.passos{grid-template-columns:1fr}}
+
+/* ---------- encomenda ---------- */
+.encomenda{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.encomenda-arte{background:var(--ferrugem);border:2px solid var(--marrom);border-radius:28px;aspect-ratio:1/1;display:grid;place-items:center;box-shadow:8px 8px 0 var(--marrom);overflow:hidden}
+.encomenda-arte svg{width:100%;height:100%}
+.encomenda h2{font-size:clamp(2.2rem,4.6vw,3.6rem);margin-bottom:18px}
+.encomenda h2 em{font-family:"Shrikhand",cursive;font-style:normal;font-weight:400;color:var(--laranja)}
+.encomenda ul{list-style:none;margin:20px 0 30px;display:grid;gap:10px}
+.encomenda li{display:flex;gap:10px;align-items:start}
+.encomenda li::before{content:"✦";color:var(--ferrugem);font-size:1.1rem;line-height:1.4}
+@media (max-width:820px){.encomenda{grid-template-columns:1fr}}
+.vitrine{margin-top:80px}
+.vitrine h3{font-size:clamp(1.9rem,3.6vw,2.8rem);margin-bottom:34px}
+.vitrine h3 em{font-family:"Shrikhand",cursive;font-style:normal;font-weight:400;color:var(--ferrugem)}
+.polas{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.pola{background:var(--papel);border:2px solid var(--marrom);padding:14px 14px 20px;box-shadow:6px 6px 0 var(--marrom);transition:transform .2s}
+.pola:nth-child(1){transform:rotate(-2deg)}.pola:nth-child(2){transform:rotate(1.5deg) translateY(10px)}.pola:nth-child(3){transform:rotate(-1deg)}.pola:nth-child(4){transform:rotate(2deg) translateY(8px)}.pola:nth-child(5){transform:rotate(1.5deg)}.pola:nth-child(6){transform:rotate(-2deg) translateY(10px)}.pola:nth-child(7){transform:rotate(1deg)}
+.pola:hover{transform:rotate(0) scale(1.02)}
+.pola img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:2px solid var(--marrom)}
+.pola figcaption{margin-top:14px;font-size:.95rem}
+.pola b{display:block;font-family:"Fraunces",serif;font-size:1.3rem;margin-bottom:4px}
+@media (max-width:1000px){.polas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.polas{grid-template-columns:1fr;max-width:420px}}
+
+
+/* ---------- sobre ---------- */
+.sobre{background:var(--marrom);color:var(--creme);border-top:2px solid var(--marrom)}
+.sobre-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.foto-moldura{aspect-ratio:2/3;border-radius:200px 200px 24px 24px;border:3px solid var(--creme);background:
+  repeating-linear-gradient(90deg,var(--mostarda) 0 28px,var(--laranja) 28px 56px,var(--ferrugem) 56px 84px,var(--azul) 84px 112px);display:grid;place-items:end center;padding:14px;position:relative;overflow:hidden}
+.foto-moldura img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:cover;object-position:50% 50%;border-radius:186px 186px 12px 12px;border:3px solid var(--marrom)}
+.foto-moldura span{position:relative;z-index:1;margin-bottom:10px}
+.foto-moldura span{background:var(--creme);color:var(--marrom);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.85rem;border:2px solid var(--marrom)}
+.sobre h2{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:20px}
+.sobre h2 em{font-family:"Shrikhand",cursive;font-style:normal;font-weight:400;color:var(--mostarda)}
+.sobre p{font-size:1.1rem;margin-bottom:16px;max-width:56ch;opacity:.92}
+@media (max-width:820px){.sobre-in{grid-template-columns:1fr}.foto-moldura{max-width:320px}}
+
+/* ---------- rodapé ---------- */
+footer{background:var(--creme);border-top:2px solid var(--marrom);padding:56px 0 0;text-align:center}
+footer .logo{font-size:2.2rem}
+footer p{margin:10px 0 24px}
+.rod-listras{height:64px;margin-top:40px;background:linear-gradient(to bottom,var(--azul) 0 20%,var(--mostarda) 20% 40%,var(--laranja) 40% 60%,var(--ferrugem) 60% 80%,var(--marrom) 80%)}
+
+/* ---------- modal & sacolinha ---------- */
+.veu{position:fixed;inset:0;background:rgba(62,36,24,.55);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.veu.on{opacity:1;pointer-events:auto}
+.modal{position:fixed;z-index:50;left:50%;top:50%;transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:.25s;width:min(920px,94vw);max-height:92vh;overflow:auto;background:var(--papel);border:2px solid var(--marrom);border-radius:28px;box-shadow:10px 10px 0 var(--marrom);display:grid;grid-template-columns:1fr 1fr}
+.modal.on{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+.modal-img{display:grid;place-items:center;border-right:2px solid var(--marrom);min-height:340px}
+.modal-img svg{width:80%}
+.modal-txt{padding:36px 32px;display:flex;flex-direction:column;gap:14px}
+.modal-txt h3{font-size:2.3rem}
+.historia{font-family:"Fraunces",serif;font-style:italic;font-size:1.1rem;border-left:4px solid var(--mostarda);padding-left:14px}
+.ficha{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:.95rem}
+.ficha dt{font-weight:700}
+.modal-acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.modal-acoes .btn{padding:12px 20px;font-size:.95rem}
+.fechar{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:2px solid var(--marrom);background:var(--creme);font-weight:700;font-size:1.1rem}
+@media (max-width:720px){.modal{grid-template-columns:1fr}.modal-img{border-right:none;border-bottom:2px solid var(--marrom);min-height:240px}.modal-img svg{width:58%}}
+
+.sacola{position:fixed;z-index:50;top:0;right:0;height:100%;width:min(420px,100vw);background:var(--papel);border-left:2px solid var(--marrom);transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column}
+.sacola.on{transform:none}
+.sacola-topo{padding:22px 24px;border-bottom:2px solid var(--marrom);display:flex;justify-content:space-between;align-items:center;background:var(--mostarda)}
+.sacola-topo h3{font-size:1.8rem}
+.sacola-topo .fechar{position:static}
+.itens{flex:1;overflow:auto;padding:18px 24px;display:flex;flex-direction:column;gap:14px}
+.item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;border-bottom:1px dashed var(--marrom);padding-bottom:14px}
+.item .mini{width:64px;height:64px;border:2px solid var(--marrom);border-radius:14px;display:grid;place-items:center}
+.item .mini svg{width:80%}
+.item b{display:block;font-family:"Fraunces",serif;font-size:1.1rem}
+.qtd{display:flex;align-items:center;gap:6px}
+.qtd button{width:28px;height:28px;border-radius:50%;border:2px solid var(--marrom);background:var(--creme);font-weight:700;line-height:1}
+.vazio{text-align:center;padding:40px 10px;opacity:.75}
+.sacola-pe{border-top:2px solid var(--marrom);padding:20px 24px;display:flex;flex-direction:column;gap:12px}
+.total{display:flex;justify-content:space-between;font-family:"Fraunces",serif;font-size:1.4rem;font-weight:800}
+.sacola-pe .btn{justify-content:center}
+.obs{font-size:.82rem;opacity:.8}
+
+.toast{position:fixed;z-index:60;left:50%;bottom:28px;transform:translate(-50%,140%);background:var(--marrom);color:var(--creme);padding:14px 22px;border-radius:999px;font-weight:700;transition:transform .3s,opacity .3s;opacity:0;max-width:92vw;text-align:center}
+.toast.on{transform:translate(-50%,0);opacity:1}
+.msg-box{width:100%;min-height:110px;border:2px solid var(--marrom);border-radius:14px;padding:10px;font:inherit;font-size:.85rem;background:var(--creme);resize:vertical;display:none}
+.msg-box.on{display:block}
+</style>
+</head>
+<body>
+
+<div class="faixa-topo"></div>
+<header>
+  <nav class="nav">
+    <a href="#inicio" class="logo">Fuxicando <span>arte, uai</span></a>
+    <ul>
+      <li><a href="#pecas">Peças</a></li>
+      <li><a href="#como-comprar">Como comprar</a></li>
+      <li><a href="#encomenda">Encomenda</a></li>
+      <li><a href="#sobre">Quem fuxica</a></li>
+    </ul>
+    <button class="btn-sacola" id="abrirSacola" aria-label="Abrir sacolinha">Sacolinha <b id="contador">0</b></button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio" style="padding:0">
+  <svg class="listras" viewBox="0 0 600 470" aria-hidden="true" id="listrasHero"></svg>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <span class="selo">Feito à mão em BH · desde 2018</span>
+      <h1>Arte que se <em>fuxica</em> daqui e dali</h1>
+      <p>Brasilidades de ponta a ponto, em cada linha e nó. De BH pro mundo todinho! Escolhe e me chama no Instagram, combinado? :)</p>
+      <div class="ctas">
+        <a class="btn btn-1" href="#pecas">Ver as peças ↓</a>
+        <a class="btn btn-2" href="https://www.instagram.com/fuxicandoarteuai/" target="_blank" rel="noopener">@fuxicandoarteuai</a>
+      </div>
+    </div>
+    <div class="hero-bastidor" id="heroBastidor"></div>
+  </div>
+</section>
+
+<div class="letreiro" aria-hidden="true"><div id="letreiro"></div></div>
+
+<!-- CATÁLOGO -->
+<section id="pecas">
+  <div class="wrap">
+    <div class="titulo-sec">
+      <h2>As <em>peças</em> da vez</h2>
+      <p>Cada uma é única (ou quase). Quando acaba, acabou, mas dá pra encomendar parecida.</p>
+    </div>
+    <div class="filtros" id="filtros"></div>
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<!-- COMO COMPRAR -->
+<section class="como" id="como-comprar">
+  <div class="wrap">
+    <div class="titulo-sec"><h2>Como comprar? <em>É fácil, sô</em></h2></div>
+    <div class="passos">
+      <div class="passo"><h3>Escolhe</h3><p>Fuça o catálogo e põe na sacolinha o que te encheu os olhos.</p></div>
+      <div class="passo"><h3>Manda</h3><p>Clica em “fechar no Insta”. A mensagem do pedido já vai prontinha, é só colar na DM.</p></div>
+      <div class="passo"><h3>Recebe</h3><p>A gente combina pagamento (Pix) e entrega: retirada em BH ou envio pelos Correios.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENCOMENDA -->
+<section id="encomenda">
+  <div class="wrap encomenda">
+    <div class="encomenda-arte" id="encomendaArte"></div>
+    <div>
+      <h2>Quer uma peça <em>só sua?</em></h2>
+      <p>Faço sob encomenda: nome, frase, bichinho de estimação, paisagem que você ama, presente pra aquela pessoa.</p>
+      <ul>
+        <li>Bastidores de 10 a 30 cm</li>
+        <li>Paleta de cores escolhida junto com você</li>
+        <li>Prazo médio de 15 a 25 dias (depende do tamanho)</li>
+      </ul>
+      <a class="btn btn-1" id="btnEncomenda" href="https://ig.me/m/fuxicandoarteuai" target="_blank" rel="noopener">Bora conversar na DM →</a>
+    </div>
+  </div>
+
+  <div class="wrap vitrine">
+    <h3>Já saiu daqui <em>sob encomenda</em></h3>
+    <div class="polas">
+      <figure class="pola"><img src="vo.jpg" alt="Bordado do avô na frente da roseira"><figcaption><b>O vô e a roseira</b>Meu vô tem uma roseira de mais de 50 anos que era da mãe dele. Minha mãe encomendou o bordado com aquarela a partir de uma foto, e ele amou!</figcaption></figure>
+      <figure class="pola"><img src="casamento.jpg" alt="Bordado de pedido de casamento na praia"><figcaption><b>O pedido de casamento</b>A amiga da noiva encomendou o momento do pedido. A gente tinha só um vídeo e uns prints escurinhos, e deu super certo!</figcaption></figure>
+      <figure class="pola"><img src="sante.jpg" alt="Viaduto Santa Tereza bordado em folha seca"><figcaption><b>Santê em folha seca</b>Viaduto Santa Tereza bordado numa folha seca, emoldurado em A4. Um dos bairros mais queridos e boêmios de BH!</figcaption></figure>
+      <figure class="pola"><img src="xeque.jpg" alt="Mão segurando lata de Xeque Mate bordada"><figcaption><b>Xeque Mate</b>Bebida brasileira, bebida mineira, que nasceu da alegria do Carnaval. Bordada em bastidor, com a mão tatuada e tudo.</figcaption></figure>
+          <figure class="pola"><img src="filtro.jpg" alt="Filtro de barro bordado"><figcaption><b>Filtro de barro</b>Vai um golinho d’água aí? Gostinho de infância, de casa de vó, de interior e de Brasil, em ponto haste, atrás, folha e cheio.</figcaption></figure>
+      <figure class="pola"><img src="foto-casamento.jpg" alt="Foto de casal bordada em moldura de acrílico"><figcaption><b>Foto bordada de casamento</b>Bordado em foto pra presente de casamento, numa moldura de acrílico. Carinho em cada pontinho florescendo do casal!</figcaption></figure>
+      <figure class="pola"><img src="baleia.jpg" alt="Baleia jubarte bordada com aquarela"><figcaption><b>Baleia jubarte</b>Bordado com aquarela e esse marzão azul! A baleia ficou um charme no cantinho escolhido.</figcaption></figure>
+</div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-in">
+    <div class="foto-moldura"><img src="livia.jpg?v=6" alt="Lívia, a artesã por trás do Fuxicando arte, uai"><span>oiê, sou a Lívia ☮</span></div>
+    <div>
+      <h2>Quem <em>fuxica</em> por aqui</h2>
+      <p>Moro em Belo Horizonte e bordo e dou nó desde 2018. O Fuxicando arte, uai nasceu da vontade de botar na linha um tantão de Brasil: a música, as festas, as comidas, as palavras que só a gente fala e, claro, o jeitinho mineiro. Mineiridades e brasilidades me encantam demais da conta!</p>
+      <p>Fuxico foi o primeiro artesanato que aprendi de verdade e vendia, lá em 2011, quando eu fazia faculdade. Fazia uns colares lindezuras! Daí veio o nome, que é meio um trocadilho: tem o fuxico, que foi como tudo começou, e tem o verbo. Sabe quando criança “faz arte”? Pois eu fico é <em>fuxicando arte</em>: cutucando, misturando e inventando. Tem gente que faz arte; eu fuxico. E não no sentido de fofoca, viu? Aqui fuxicar é prosear, trocar ideia, de ponta a ponto.</p>
+      <p>Além das peças, eu dou oficinas de bordado e macramê. Se quiser aprender a fuxicar também, me chama!</p>
+      <a class="btn btn-1" href="https://www.instagram.com/fuxicandoarteuai/" target="_blank" rel="noopener">Segue lá no Insta</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#inicio" class="logo">Fuxicando <span>arte, uai</span></a>
+    <p>Bordado livre &amp; macramê · Belo Horizonte, MG</p>
+    <a class="btn btn-2" href="https://www.instagram.com/fuxicandoarteuai/" target="_blank" rel="noopener">instagram.com/fuxicandoarteuai</a>
+  </div>
+  <div class="rod-listras"></div>
+</footer>
+
+<!-- modal produto -->
+<div class="veu" id="veu"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <button class="fechar" data-fechar aria-label="Fechar">✕</button>
+  <div class="modal-img" id="mImg"></div>
+  <div class="modal-txt">
+    <span class="tag" id="mTag" style="position:static;align-self:start"></span>
+    <h3 id="mNome"></h3>
+    <div class="preco" id="mPreco"></div>
+    <p class="historia" id="mHist"></p>
+    <dl class="ficha" id="mFicha"></dl>
+    <div class="modal-acoes">
+      <button class="btn btn-1" id="mAdd">Pôr na sacolinha</button>
+      <button class="btn btn-2" id="mDireto">Pedir só essa no Insta</button>
+    </div>
+  </div>
+</div>
+
+<!-- sacolinha -->
+<aside class="sacola" id="sacola" aria-label="Sacolinha">
+  <div class="sacola-topo"><h3>Sacolinha</h3><button class="fechar" data-fechar aria-label="Fechar">✕</button></div>
+  <div class="itens" id="itens"></div>
+  <div class="sacola-pe">
+    <div class="total"><span>Total</span><span id="total">R$ 0</span></div>
+    <button class="btn btn-1" id="fecharPedido">Fechar pedido no Insta →</button>
+    <textarea class="msg-box" id="msgBox" readonly></textarea>
+    <p class="obs">A mensagem do pedido é copiada sozinha. Abriu a DM, é só colar e mandar. Frete e pagamento a gente combina por lá.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   CONFIG — é só editar aqui
+   ========================================================= */
+const INSTAGRAM = "fuxicandoarteuai";
+
+const PRODUTOS = [
+  { id:"uai-verde-agua", nome:"Uai verde-água", cat:"Plaquinhas", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"uai-verde-agua.jpg",
+    historia:"Uai, em ponto cruz verde-água na madeira. A palavra que resolve qualquer conversa, pra ficar na estante ou na mesa.",
+    ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
+  { id:"uai-menta", nome:"Uai verde-menta", cat:"Plaquinhas", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"uai-menta.jpg",
+    historia:"Uai, em ponto cruz num verde-menta clarinho, bem delicado na madeira.",
+    ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
+  { id:"oxe", nome:"Oxe!", cat:"Plaquinhas", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"oxe.jpg",
+    historia:"Time uai ou time oxe? Oxe! em ponto cruz roxo na madeira, pra quem é dos dois times.",
+    ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
+  { id:"saudade-azul", nome:"Saudade azul", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-azul.jpg",
+    historia:"A palavra mais brasileira que existe, em ponto cruz azul na madeira.",
+    ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
+  { id:"saudade-cru", nome:"Saudade cru", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-cru.jpg",
+    historia:"Saudade em ponto cruz na linha cru, que fica um charme no tom avermelhado da madeira.",
+    ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
+  { id:"arreda", nome:"Arreda!", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"arreda.jpg",
+    historia:"Arreda! em letra cursiva bordada em roxo na madeira. Mineirês puro.",
+    ficha:{Técnica:"Bordado em letra cursiva na madeira", Prazo:"Pronta entrega"} },
+  { id:"let-it-be", nome:"Let it be", cat:"Plaquinhas", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"let-it-be.jpg",
+    historia:"Let it be em letra cursiva bordada em vermelho na madeira.",
+    ficha:{Técnica:"Bordado em letra cursiva na madeira", Prazo:"Pronta entrega"} },
+  { id:"gal", nome:"Gal Costa", cat:"Bordado", preco:null, fundo:"#3E2418", foto:"gal.jpg",
+    historia:"Gal impressa em algodão cru, com as flores do cabelo bordadas em ponto cheio. Das inúmeras e maravilhosas maneiras que o bordado pode ser utilizado! ✨",
+    ficha:{Técnica:"Impressão em algodão cru + bordado em ponto cheio", Moldura:"Quadro de madeira", Prazo:"A combinar"} },
+  { id:"rita", nome:"Rita Lee", cat:"Bordado", preco:null, fundo:"#3E2418", foto:"rita.jpg",
+    historia:"Rita Lee em aquarela, com a boca bordada em ponto cheio. Diva divante eternizada e emoldurada! ✨",
+    ficha:{Técnica:"Aquarela + bordado em ponto cheio", Suporte:"Bastidor de madeira", Prazo:"A combinar"} },
+  { id:"belchior", nome:"Belchior", cat:"Bordado", preco:null, fundo:"#3E2418", foto:"belchior.jpg",
+    historia:"Saudoso Belchior! Traço em ponto atrás, com um verso dele bordado em arco por cima.",
+    ficha:{Técnica:"Bordado livre em ponto atrás + aquarela", Suporte:"Bastidor de madeira", Prazo:"A combinar"} },
+  { id:"macrame-pixel", nome:"Macramê Pixel", cat:"Sob encomenda", preco:null, fundo:"#3E2418", foto:"macrame-uai.jpg",
+    historia:"Time uai ou time oxe?! Pixel art em macramê com a palavra (ou o desenho) que você quiser. Brasilidade pura de ponta a ponta, entrelaçando em nós cada cantinho.",
+    ficha:{Técnica:"Macramê em pixel art", Materiais:"Barbante de algodão e bastão de madeira", Prazo:"A combinar"} },
+  { id:"lustre-terracota", nome:"Lustre Terracota", cat:"Macramê", preco:null, fundo:"#3E2418", foto:"lustre-terracota.jpg",
+    historia:"Lustre em macramê na cor terracota. Coisa mais linda de (vi)ver! ✨",
+    ficha:{Tamanho:"40 cm de diâmetro", Cor:"Terracota", Prazo:"A combinar"} },
+  { id:"lustre-azul", nome:"Lustre Azul", cat:"Macramê", preco:null, fundo:"#3E2418", foto:"lustre-azul.jpg",
+    historia:"Todo trabalhado em nó quadrado, nó pipoca e nó colmeia no acabamento (amo os nomes dos nós do macramê!) ✨",
+    ficha:{Tamanho:"40 cm de diâmetro", Cor:"Azul", Prazo:"A combinar"} },
+  { id:"lustre-cru", nome:"Lustre Cru", cat:"Macramê", preco:null, fundo:"#3E2418", foto:"lustre-cru.jpg",
+    historia:"Luz! Luz! Luz! ✨ Uma luz com charme deixa o ambiente ainda mais elegante, né?",
+    ficha:{Tamanho:"30 cm de diâmetro × 29 cm de altura", Materiais:"Barbante 24 fios 100% algodão, cor cru", Prazo:"A combinar"} },
+  { id:"uai-frances", nome:"Uai em nó francês", cat:"Sob encomenda", preco:null, fundo:"#3E2418", foto:"uai-frances.jpg",
+    historia:"E essas cores?! E esse degradê?! E essa textura?! Aôôô trem bunito, sô! Todo em nó francês, no degradê que você escolher.",
+    ficha:{Tamanho:"Bastidor de madeira de 16 cm", Técnica:"Nó francês em degradê", Prazo:"A combinar"} },
+  { id:"retrato", nome:"Retrato bordado", cat:"Sob encomenda", preco:null, fundo:"#3E2418", foto:"retrato.jpg",
+    historia:"Você manda a foto e eu transformo em bordado com aquarela. Esse aqui é da Larissa, e olha a paz que esse bordado-foto transmite!",
+    ficha:{Técnica:"Bordado livre + aquarela, a partir da sua foto", Tamanho:"A combinar", Prazo:"A combinar"} },
+];
+
+/* =========================================================
+   Ilustrações (SVG) — trocar por fotos reais depois
+   ========================================================= */
+const C = {marrom:"#3E2418",ferr:"#B5452A",lar:"#E0782F",most:"#E2A630",azul:"#4F9089",verde:"#607648",creme:"#F4E8CF",papel:"#FBF3E2",rosa:"#D9826B"};
+let uid = 0;
+function bastidor(miolo){
+  const id = "c"+(uid++);
+  return `<svg viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
+    <rect x="98" y="2" width="24" height="22" rx="4" fill="${C.marrom}"/>
+    <rect x="92" y="14" width="36" height="10" rx="3" fill="#8A5A36" stroke="${C.marrom}" stroke-width="2"/>
+    <circle cx="110" cy="128" r="104" fill="#C98D55" stroke="${C.marrom}" stroke-width="3"/>
+    <circle cx="110" cy="128" r="92" fill="#B47845" stroke="${C.marrom}" stroke-width="2"/>
+    <circle cx="110" cy="128" r="86" fill="${C.papel}" stroke="${C.marrom}" stroke-width="2"/>
+    <clipPath id="${id}"><circle cx="110" cy="128" r="85"/></clipPath>
+    <g clip-path="url(#${id})">${miolo}</g>
+  </svg>`;
+}
+const ponto = 'stroke-dasharray="7 4" stroke-linecap="round" fill="none"';
+const ARTES = {
+  folha(){ return bastidor(`
+      <path d="M58 196 Q40 120 110 62 Q176 110 150 186 Q110 214 58 196 Z" fill="${C.verde}" stroke="${C.marrom}" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M66 190 Q100 140 112 70" stroke="${C.most}" stroke-width="3" ${ponto}/>
+      ${[[84,160,58,130],[92,140,70,104],[100,118,88,84],[86,164,128,150],[96,140,138,118],[104,116,134,92]].map(([a,b,c,d])=>`<path d="M${a} ${b} Q${(a+c)/2} ${(b+d)/2-6} ${c} ${d}" stroke="${C.creme}" stroke-width="2.5" ${ponto}/>`).join("")}
+      <path d="M150 92 Q178 70 190 96 Q172 112 150 92 Z" fill="${C.most}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M152 92 Q170 90 186 96" stroke="${C.marrom}" stroke-width="1.5" ${ponto}/>`);},
+  andorinhasBordadas(){ return bastidor(`<image href="andorinhas-bordadas.jpg?v=4" x="24" y="42" width="172" height="172" preserveAspectRatio="xMidYMid slice"/>`);},
+  andorinha(){
+    const SIDE=`<ellipse cx="13" cy="20" rx="8" ry="3.3" transform="rotate(10 13 20)"/><circle cx="7" cy="18.6" r="3.3"/><path d="M4 18 L0.6 19.2 L4.2 20 Z"/><path d="M11 18.6 C15 11 23 5 37 3 C26 8 19 13 15.5 20.5 Z"/><path d="M19 21 C25 21.3 31 22 39.5 24 C31 23.4 26 23.3 21.5 23.4 C26 25.6 31 29 36 34 C29 30 24 26.5 18.6 23.6 Z"/>`;
+    const andor=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k}) rotate(-16 20 20)">
+        <g fill="${C.marrom}">${SIDE}</g>
+        <path d="M14 16 C17.5 11 23 7 31 4.6" stroke="${C.creme}" stroke-width="${.5*2.9/k*.6+.2}" stroke-dasharray="1.6 1.1" stroke-linecap="round" fill="none"/>
+        <ellipse cx="16" cy="21.6" rx="6.5" ry="1.6" transform="rotate(10 16 21.6)" fill="${C.creme}"/>
+        <path d="M4.2 20 Q5.5 22.6 8.6 21.8 Q8.8 20.6 7.6 20 Z" fill="${C.ferr}"/>
+        <path d="M4 18 L0.6 19.2 L4.2 20 Z" fill="${C.most}"/>
+        <circle cx="6.5" cy="17.7" r=".85" fill="${C.creme}"/><circle cx="6.3" cy="17.7" r=".45" fill="${C.marrom}"/>
+      </g>`;
+    return bastidor(`
+      <path d="M40 196 Q90 168 150 184 T214 170" stroke="${C.verde}" stroke-width="3" ${ponto}/>
+      <ellipse cx="66" cy="186" rx="9" ry="5" transform="rotate(-30 66 186)" fill="${C.verde}" stroke="${C.marrom}" stroke-width="1.5"/>
+      <ellipse cx="120" cy="174" rx="9" ry="5" transform="rotate(20 120 174)" fill="${C.verde}" stroke="${C.marrom}" stroke-width="1.5"/>
+      ${[[70,84,2.55],[44,60,1.2],[34,124,1.0]].map(([x,y,k])=>andor(x,y,k)).join("")}`);},
+  texto(p){ return bastidor(`
+      <text x="110" y="${p.texto.length>8?132:138}" text-anchor="middle" font-family="Shrikhand" font-size="${p.texto.length>8?30:40}" fill="${C.ferr}" stroke="${C.marrom}" stroke-width="1">${p.texto}</text>
+      <path d="M58 158 Q110 176 162 158" stroke="${C.azul}" stroke-width="3" ${ponto}/>
+      <circle cx="74" cy="86" r="8" fill="${C.most}" stroke="${C.marrom}" stroke-width="2"/>
+      <circle cx="146" cy="86" r="8" fill="${C.lar}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M80 190 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8 l6 -8 l6 8" stroke="${C.verde}" stroke-width="3" fill="none"/>`);},
+  serra(){ return bastidor(`
+      <rect x="0" y="0" width="220" height="240" fill="${C.most}" opacity=".35"/>
+      <circle cx="110" cy="118" r="30" fill="${C.lar}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M20 168 L60 128 L84 148 L118 112 L150 146 L172 130 L210 168 Z" fill="${C.verde}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M20 168 L60 128 L84 148 L118 112 L150 146 L172 130 L210 168" stroke="${C.most}" stroke-width="3" ${ponto}/>
+      <rect x="0" y="168" width="220" height="80" fill="${C.ferr}"/>
+      <path d="M30 186 H190" stroke="${C.most}" stroke-width="3" ${ponto}/>
+      <path d="M44 202 H176" stroke="${C.creme}" stroke-width="3" ${ponto}/>`);},
+  cafe(){ return bastidor(`
+      <path d="M62 120 h64 v34 q0 26 -32 26 q-32 0 -32 -26 z" fill="${C.ferr}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M126 130 q20 0 20 14 q0 14 -20 14" fill="none" stroke="${C.marrom}" stroke-width="5"/>
+      <path d="M78 108 q-8 -12 0 -24 M96 108 q-8 -12 0 -24 M114 108 q-8 -12 0 -24" stroke="${C.azul}" stroke-width="3" ${ponto}/>
+      <circle cx="160" cy="176" r="18" fill="${C.most}" stroke="${C.marrom}" stroke-width="2"/>
+      <circle cx="140" cy="186" r="14" fill="${C.most}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M50 184 H124" stroke="${C.marrom}" stroke-width="3" ${ponto}/>`);},
+  coracao(){ return bastidor(`
+      <path d="M110 186 C40 140 60 80 110 112 C160 80 180 140 110 186 Z" fill="${C.ferr}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M110 172 C58 136 74 94 110 122 C146 94 162 136 110 172 Z" stroke="${C.most}" stroke-width="3" ${ponto}/>
+      <text x="110" y="78" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="700" font-size="16" fill="${C.marrom}">seu nome aqui</text>`);},
+  macrame(){ let s="",n=10;
+    for(let i=0;i<n;i++){const x=30+i*(160/(n-1));s+=`<path d="M${x} 34 V200" stroke="${C.creme}" stroke-width="5" stroke-linecap="round"/>`;}
+    let k="";for(let r=0;r<5;r++){for(let i=0;i<(r%2?8:9);i++){k+=`<circle cx="${(r%2?39:30)+i*17.8}" cy="${60+r*22}" r="7" fill="${C.most}" stroke="${C.marrom}" stroke-width="2"/>`;}}
+    return `<svg viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
+      <path d="M110 4 L20 30 M110 4 L200 30" stroke="${C.marrom}" stroke-width="2"/>
+      ${s}      ${k}
+      <path d="M40 176 L110 210 L180 176" stroke="${C.ferr}" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <rect x="10" y="26" width="200" height="12" rx="6" fill="#8A5A36" stroke="${C.marrom}" stroke-width="2"/>
+      ${Array.from({length:14},(_,i)=>`<path d="M${36+i*11.5} 200 V${220+(i%3)*6}" stroke="${C.creme}" stroke-width="4" stroke-linecap="round"/>`).join("")}
+    </svg>`;},
+  vaso(){ return `<svg viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="110" cy="18" r="12" fill="none" stroke="#8A5A36" stroke-width="5"/>
+      ${[-1,-.35,.35,1].map(d=>`<path d="M110 30 Q${110+d*40} 100 ${110+d*58} 150" stroke="${C.creme}" stroke-width="4" fill="none"/>`).join("")}
+      ${[70,100].map(y=>`<circle cx="${110-(y-30)*.5}" cy="${y}" r="5" fill="${C.most}" stroke="${C.marrom}" stroke-width="1.5"/><circle cx="${110+(y-30)*.5}" cy="${y}" r="5" fill="${C.most}" stroke="${C.marrom}" stroke-width="1.5"/>`).join("")}
+      <path d="M58 150 h104 l-12 56 h-80 z" fill="${C.ferr}" stroke="${C.marrom}" stroke-width="2"/>
+      <path d="M110 150 q-30 -40 -50 -30 q20 6 50 30 q10 -50 40 -50 q-6 30 -40 50" fill="${C.verde}" stroke="${C.marrom}" stroke-width="2"/>
+      <circle cx="110" cy="214" r="7" fill="${C.most}" stroke="${C.marrom}" stroke-width="1.5"/>
+      ${[-12,-4,4,12].map(d=>`<path d="M${110+d} 220 V236" stroke="${C.creme}" stroke-width="3" stroke-linecap="round"/>`).join("")}
+    </svg>`;},
+};
+const arte = p => p.foto ? `<img class="foto-peca" src="${p.foto}" alt="${p.nome}">` : ARTES[p.arte](p);
+
+/* listras do hero, estilo pôster de 76 */
+(function(){
+  const cores=[C.marrom,C.ferr,C.lar,C.most,C.creme];
+  let s="";cores.forEach((c,i)=>{const R=110+i*46;s+=`<path d="M-20 ${130+R} H250 A${R} ${R} 0 0 0 ${250+R} 130 V-20" stroke="${c}" stroke-width="42" fill="none"/>`;});
+  document.getElementById("listrasHero").innerHTML=s;
+  document.getElementById("heroBastidor").innerHTML=ARTES.andorinhasBordadas();
+  document.getElementById("encomendaArte").innerHTML=`<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    ${[C.most,C.lar,C.creme,C.azul,C.marrom].map((c,i)=>`<circle cx="200" cy="420" r="${380-i*62}" fill="${c}" stroke="${C.marrom}" stroke-width="2"/>`).join("")}
+    <text x="200" y="120" text-anchor="middle" font-family="Shrikhand" font-size="46" fill="${C.creme}" stroke="${C.marrom}" stroke-width="2">feito pra você</text>
+  </svg>`;
+  const frase=["bordado livre","✦","macramê","✦","feito à mão em BH","✦","peças únicas","✦","encomendas abertas","✦"];
+  const SIDE_MINI=`<ellipse cx="13" cy="20" rx="8" ry="3.3" transform="rotate(10 13 20)"/><circle cx="7" cy="18.6" r="3.3"/><path d="M4 18 L0.6 19.2 L4.2 20 Z"/><path d="M11 18.6 C15 11 23 5 37 3 C26 8 19 13 15.5 20.5 Z"/><path d="M19 21 C25 21.3 31 22 39.5 24 C31 23.4 26 23.3 21.5 23.4 C26 25.6 31 29 36 34 C29 30 24 26.5 18.6 23.6 Z"/>`;
+  const mini=`<img class="mini-andorinha" src="mini-andorinha.png" alt="">`;
+  const linha=frase.map(t=>t==="✦"?`<span class="estrela">${mini}</span>`:`<span>${t}</span>`).join("");
+  document.getElementById("letreiro").innerHTML=linha+linha+linha+linha;
+})();
+
+/* =========================================================
+   Catálogo
+   ========================================================= */
+const precoHTML = p => (p.precoDe?`<s class="de">${brl(p.precoDe)}</s> `:"")+brl(p.preco);
+const brl = v => v==null ? "a combinar" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:0});
+const cats = ["Tudo",...new Set(PRODUTOS.map(p=>p.cat))];
+let filtro="Tudo";
+const elF=document.getElementById("filtros"), elG=document.getElementById("grade");
+
+function renderFiltros(){
+  elF.innerHTML=cats.map(c=>`<button class="filtro ${c===filtro?"ativo":""}" data-cat="${c}">${c}</button>`).join("");
+}
+function renderGrade(){
+  const lista=PRODUTOS.filter(p=>filtro==="Tudo"||p.cat===filtro);
+  elG.innerHTML=lista.map(p=>`
+    <button class="card" data-id="${p.id}">
+      <div class="card-img" style="background:${p.fundo}">
+        <span class="tag ${p.esgotado?"esgotado":""}">${p.esgotado?"esgotou · encomenda":p.destaque?"em destaque ✨":(p.tag||p.cat)}</span>
+        ${arte(p)}
+      </div>
+      <div class="card-info">
+        <h3>${p.nome}</h3>
+        <small>${(p.ficha.Tamanho&&p.ficha.Tamanho!=="A combinar")?p.ficha.Tamanho:p.ficha.Técnica}</small>
+        <div class="card-pe"><span class="preco">${precoHTML(p)}</span><span class="ver">quero ver →</span></div>
+      </div>
+    </button>`).join("");
+}
+elF.addEventListener("click",e=>{const b=e.target.closest(".filtro");if(!b)return;filtro=b.dataset.cat;renderFiltros();renderGrade();});
+elG.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)abrirModal(c.dataset.id);});
+renderFiltros();renderGrade();
+
+/* =========================================================
+   Modal do produto
+   ========================================================= */
+const $=id=>document.getElementById(id);
+let atual=null;
+function abrirModal(id){
+  atual=PRODUTOS.find(p=>p.id===id);
+  $("mImg").style.background=atual.fundo;
+  $("mImg").innerHTML=arte(atual);
+  $("mTag").textContent=atual.esgotado?"esgotou · faço sob encomenda":atual.cat;
+  $("mNome").textContent=atual.nome;
+  $("mPreco").innerHTML=precoHTML(atual);
+  $("mHist").textContent=atual.historia;
+  $("mFicha").innerHTML=Object.entries(atual.ficha).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("");
+  $("mAdd").textContent=atual.esgotado||atual.preco==null?"Pôr na sacolinha (encomenda)":"Pôr na sacolinha";
+  $("modal").classList.add("on");$("veu").classList.add("on");
+}
+function fecharTudo(){$("modal").classList.remove("on");$("sacola").classList.remove("on");$("veu").classList.remove("on");}
+document.querySelectorAll("[data-fechar]").forEach(b=>b.addEventListener("click",fecharTudo));
+$("veu").addEventListener("click",fecharTudo);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharTudo();});
+
+/* =========================================================
+   Sacolinha + pedido pela DM
+   ========================================================= */
+let sacola={};
+try{sacola=JSON.parse(localStorage.getItem("fuxicando-sacola")||"{}")}catch(e){}
+const salvar=()=>{try{localStorage.setItem("fuxicando-sacola",JSON.stringify(sacola))}catch(e){}};
+
+function addSacola(id){sacola[id]=(sacola[id]||0)+1;salvar();renderSacola();toast("Foi pra sacolinha ✨");}
+function renderSacola(){
+  const ids=Object.keys(sacola).filter(id=>sacola[id]>0);
+  $("contador").textContent=ids.reduce((s,id)=>s+sacola[id],0);
+  if(!ids.length){$("itens").innerHTML=`<div class="vazio"><p style="font-family:Shrikhand;font-size:1.6rem;color:var(--ferrugem)">tá vazia, sô!</p><p>Bora escolher um trem bão?</p></div>`;}
+  else $("itens").innerHTML=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);return `
+    <div class="item">
+      <div class="mini" style="background:${p.fundo}">${arte(p)}</div>
+      <div><b>${p.nome}</b><small>${brl(p.preco)}${p.esgotado?" · encomenda":""}</small></div>
+      <div class="qtd"><button data-menos="${id}">−</button><span>${sacola[id]}</span><button data-mais="${id}">+</button></div>
+    </div>`;}).join("");
+  const tot=ids.reduce((s,id)=>{const p=PRODUTOS.find(x=>x.id===id);return s+(p.preco||0)*sacola[id];},0);
+  const temCombinar=ids.some(id=>PRODUTOS.find(x=>x.id===id).preco==null);
+  $("total").textContent=brl(tot)+(temCombinar?" + a combinar":"");
+  $("msgBox").classList.remove("on");
+}
+$("itens").addEventListener("click",e=>{
+  const m=e.target.dataset.mais,n=e.target.dataset.menos;
+  if(m)sacola[m]++; if(n)sacola[n]--; if(m||n){salvar();renderSacola();}
+});
+$("abrirSacola").addEventListener("click",()=>{renderSacola();$("sacola").classList.add("on");$("veu").classList.add("on");});
+$("mAdd").addEventListener("click",()=>{addSacola(atual.id);fecharTudo();});
+
+function montarMensagem(ids){
+  const linhas=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);const q=sacola[id]||1;return `• ${q}x ${p.nome} (${brl(p.preco)})${p.esgotado?" — sob encomenda":""}`;});
+  return `Oi, Lívia! Vim pelo site e quero fechar esse pedido:\n${linhas.join("\n")}\n\nMe passa o frete e como pago? 🧡`;
+}
+async function mandarDM(texto){
+  let copiou=false;
+  try{await navigator.clipboard.writeText(texto);copiou=true;}catch(e){}
+  const a=document.createElement("a");a.href=`https://ig.me/m/${INSTAGRAM}`;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+  if(copiou)toast("Mensagem copiada! Agora é só colar na DM 🧡");
+  else{ $("msgBox").value=texto;$("msgBox").classList.add("on");toast("Copia a mensagem aqui embaixo e cola na DM");}
+}
+$("fecharPedido").addEventListener("click",()=>{
+  const ids=Object.keys(sacola).filter(id=>sacola[id]>0);
+  if(!ids.length){toast("Põe alguma peça na sacolinha primeiro ✨");return;}
+  mandarDM(montarMensagem(ids));
+});
+$("mDireto").addEventListener("click",()=>{
+  const p=atual;mandarDM(`Oi, Lívia! Vim pelo site e me apaixonei pela peça “${p.nome}” (${brl(p.preco)})${p.esgotado?" — sei que esgotou, dá pra fazer sob encomenda?":". Ainda tem?"} 🧡`);
+});
+
+let tt;function toast(t){$("toast").textContent=t;$("toast").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("toast").classList.remove("on"),2800);}
+renderSacola();
+
+/* Bandinho: duas andorinhas seguem o cursor enquanto ele voa */
+(function(){
+  if(!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const URI="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cg%20transform%3D%22translate%283%202%29%20scale%28.65%29%20rotate%28-16%2020%2020%29%22%3E%3Cg%20fill%3D%22%23F4E8CF%22%20stroke%3D%22%23F4E8CF%22%20stroke-width%3D%222.8%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%2220%22%20rx%3D%228%22%20ry%3D%223.3%22%20transform%3D%22rotate%2810%2013%2020%29%22/%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%2218.6%22%20r%3D%223.3%22/%3E%0A%3Cpath%20d%3D%22M4%2018%20L0.6%2019.2%20L4.2%2020%20Z%22/%3E%0A%3Cpath%20d%3D%22M11%2018.6%20C15%2011%2023%205%2037%203%20C26%208%2019%2013%2015.5%2020.5%20Z%22/%3E%0A%3Cpath%20d%3D%22M19%2021%20C25%2021.3%2031%2022%2039.5%2024%20C31%2023.4%2026%2023.3%2021.5%2023.4%20C26%2025.6%2031%2029%2036%2034%20C29%2030%2024%2026.5%2018.6%2023.6%20Z%22/%3E%3C/g%3E%3Cg%20fill%3D%22%233E2418%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%2220%22%20rx%3D%228%22%20ry%3D%223.3%22%20transform%3D%22rotate%2810%2013%2020%29%22/%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%2218.6%22%20r%3D%223.3%22/%3E%0A%3Cpath%20d%3D%22M4%2018%20L0.6%2019.2%20L4.2%2020%20Z%22/%3E%0A%3Cpath%20d%3D%22M11%2018.6%20C15%2011%2023%205%2037%203%20C26%208%2019%2013%2015.5%2020.5%20Z%22/%3E%0A%3Cpath%20d%3D%22M19%2021%20C25%2021.3%2031%2022%2039.5%2024%20C31%2023.4%2026%2023.3%2021.5%2023.4%20C26%2025.6%2031%2029%2036%2034%20C29%2030%2024%2026.5%2018.6%2023.6%20Z%22/%3E%3C/g%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2221.6%22%20rx%3D%226.5%22%20ry%3D%221.6%22%20transform%3D%22rotate%2810%2016%2021.6%29%22%20fill%3D%22%23F4E8CF%22/%3E%3Ccircle%20cx%3D%226.4%22%20cy%3D%2220.2%22%20r%3D%222%22%20fill%3D%22%23B5452A%22/%3E%3Ccircle%20cx%3D%226.6%22%20cy%3D%2217.8%22%20r%3D%22.9%22%20fill%3D%22%23F4E8CF%22/%3E%3C/g%3E%3C/svg%3E";
+  const cfg=[{s:.7,lag:.13,a:.38},{s:.55,lag:.1,a:.22}];
+  const birds=cfg.map(c=>{
+    const d=document.createElement("div");
+    d.className="bandinho"; d.setAttribute("aria-hidden","true");
+    d.style.cssText=`position:fixed;left:0;top:0;width:32px;height:32px;pointer-events:none;z-index:9999;opacity:0;transition:opacity .35s;background:url("${URI}") no-repeat;background-size:32px 32px;transform-origin:4px 18px;will-change:transform;filter:brightness(0) blur(.7px)`;
+    document.body.appendChild(d);
+    return {el:d,x:0,y:0,...c};
+  });
+  let mx=-100,my=-100,last=0,anim=false,primeiro=true;
+  addEventListener("mousemove",e=>{
+    if(primeiro){birds.forEach(b=>{b.x=e.clientX;b.y=e.clientY;});primeiro=false;}
+    mx=e.clientX;my=e.clientY;last=performance.now();
+    birds.forEach(b=>b.el.style.opacity=b.a);
+    if(!anim){anim=true;requestAnimationFrame(tick);}
+  },{passive:true});
+  document.addEventListener("mouseleave",()=>birds.forEach(b=>b.el.style.opacity=0));
+  function tick(t){
+    let tx=mx,ty=my;
+    birds.forEach(b=>{
+      b.x+=(tx-b.x)*b.lag; b.y+=(ty-b.y)*b.lag;
+      b.el.style.transform=`translate(${b.x-4}px,${b.y-18}px) scale(${b.s})`;
+      tx=b.x; ty=b.y;
+    });
+    if(t-last>180) birds.forEach(b=>b.el.style.opacity=0);
+    if(t-last<900) requestAnimationFrame(tick); else anim=false;
+  }
+})();
+
+</script>
+</body>
+</html>
