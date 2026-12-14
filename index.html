@@ -140,15 +140,22 @@ section{padding:96px 0}
 .vitrine{margin-top:80px}
 .vitrine h3{font-size:clamp(1.9rem,3.6vw,2.8rem);margin-bottom:34px}
 .vitrine h3 em{font-family:"Shrikhand",cursive;font-style:normal;font-weight:400;color:var(--ferrugem)}
-.polas{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.vitrine-topo{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.vitrine-topo h3{margin-bottom:0}
+.setas{display:flex;gap:10px}
+.seta{width:48px;height:48px;border-radius:50%;border:2px solid var(--marrom);background:var(--creme);color:var(--marrom);font-size:1.3rem;font-weight:700;box-shadow:3px 3px 0 var(--marrom);display:grid;place-items:center}
+.seta:disabled{opacity:.35;box-shadow:none}
+.polas{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*28px)/4);gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:16px 10px 30px;margin:0 -10px;scrollbar-width:none}
+.polas::-webkit-scrollbar{display:none}
+.pola{scroll-snap-align:start}
 .pola{background:var(--papel);border:2px solid var(--marrom);padding:14px 14px 20px;box-shadow:6px 6px 0 var(--marrom);transition:transform .2s}
 .pola:nth-child(1){transform:rotate(-2deg)}.pola:nth-child(2){transform:rotate(1.5deg) translateY(10px)}.pola:nth-child(3){transform:rotate(-1deg)}.pola:nth-child(4){transform:rotate(2deg) translateY(8px)}.pola:nth-child(5){transform:rotate(1.5deg)}.pola:nth-child(6){transform:rotate(-2deg) translateY(10px)}.pola:nth-child(7){transform:rotate(1deg)}
 .pola:hover{transform:rotate(0) scale(1.02)}
 .pola img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:2px solid var(--marrom)}
 .pola figcaption{margin-top:14px;font-size:.95rem}
 .pola b{display:block;font-family:"Fraunces",serif;font-size:1.3rem;margin-bottom:4px}
-@media (max-width:1000px){.polas{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:600px){.polas{grid-template-columns:1fr;max-width:420px}}
+@media (max-width:1000px){.polas{grid-auto-columns:calc((100% - 28px)/2)}}
+@media (max-width:600px){.polas{grid-auto-columns:82%}}
 
 
 /* ---------- sobre ---------- */
@@ -275,8 +282,11 @@ footer p{margin:10px 0 24px}
   </div>
 
   <div class="wrap vitrine">
-    <h3>Já saiu daqui <em>sob encomenda</em></h3>
-    <div class="polas">
+    <div class="vitrine-topo">
+      <h3>Já saiu daqui <em>sob encomenda</em></h3>
+      <div class="setas"><button class="seta" id="polaAnt" aria-label="Ver anteriores">←</button><button class="seta" id="polaProx" aria-label="Ver mais">→</button></div>
+    </div>
+    <div class="polas" id="polas">
       <figure class="pola"><img src="vo.jpg" alt="Bordado do avô na frente da roseira"><figcaption><b>O vô e a roseira</b>Meu vô tem uma roseira de mais de 50 anos que era da mãe dele. Minha mãe encomendou o bordado com aquarela a partir de uma foto, e ele amou!</figcaption></figure>
       <figure class="pola"><img src="casamento.jpg" alt="Bordado de pedido de casamento na praia"><figcaption><b>O pedido de casamento</b>A amiga da noiva encomendou o momento do pedido. A gente tinha só um vídeo e uns prints escurinhos, e deu super certo!</figcaption></figure>
       <figure class="pola"><img src="sante.jpg" alt="Viaduto Santa Tereza bordado em folha seca"><figcaption><b>Santê em folha seca</b>Viaduto Santa Tereza bordado numa folha seca, emoldurado em A4. Um dos bairros mais queridos e boêmios de BH!</figcaption></figure>
@@ -656,6 +666,17 @@ renderSacola();
   }
 })();
 
+
+/* Carrossel da vitrine */
+(function(){
+  const el=document.getElementById("polas"), a=document.getElementById("polaAnt"), p=document.getElementById("polaProx");
+  if(!el) return;
+  const passo=()=>{const f=el.querySelector(".pola");return f?f.getBoundingClientRect().width+28:300;};
+  const att=()=>{a.disabled=el.scrollLeft<5;p.disabled=el.scrollLeft+el.clientWidth>=el.scrollWidth-5;};
+  a.addEventListener("click",()=>el.scrollBy({left:-passo(),behavior:"smooth"}));
+  p.addEventListener("click",()=>el.scrollBy({left:passo(),behavior:"smooth"}));
+  el.addEventListener("scroll",att,{passive:true}); addEventListener("resize",att); att();
+})();
 </script>
 </body>
 </html>
