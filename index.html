@@ -461,6 +461,9 @@ const PRODUTOS = [
   { id:"uai-frances", nome:"Uai em nó francês", cat:"Bordado", preco:175, tag:"sob encomenda", fundo:"#3E2418", foto:"uai-frances.jpg",
     historia:"E essas cores?! E esse degradê?! E essa textura?! Aôôô trem bunito, sô! Todo em nó francês, no degradê que você escolher.",
     ficha:{Tamanho:"Bastidor de madeira de 16 cm", Técnica:"Nó francês em degradê", Prazo:"A combinar"} },
+  { id:"folha-seca", nome:"Bordado em folha seca", cat:"Bordado", preco:170, aPartir:true, tag:"sob encomenda", fundo:"#3E2418", foto:"sante.jpg",
+    historia:"Uma folha seca que vira bordado e vai pra moldura. Geralmente é uma frase curtinha, mas dá pra bordar desenho também, igual esse Santê, o Viaduto Santa Tereza aqui de BH. O valor muda conforme o que for bordado.",
+    ficha:{Acabamento:"Emoldurado em moldura A4", Técnica:"Bordado livre em folha seca", Prazo:"A combinar"} },
   { id:"retrato", nome:"Retrato bordado", cat:"Bordado", preco:null, tag:"sob encomenda", fundo:"#3E2418", foto:"retrato.jpg",
     historia:"Você manda a foto e eu transformo em bordado com aquarela. Esse aqui é da Larissa, e olha a paz que esse bordado-foto transmite!",
     ficha:{Técnica:"Bordado livre + aquarela, a partir da sua foto", Tamanho:"A combinar", Prazo:"A combinar"} },
@@ -574,7 +577,8 @@ const arte = p => p.foto ? `<img class="foto-peca" src="${p.foto}" alt="${p.nome
 /* =========================================================
    Catálogo
    ========================================================= */
-const precoHTML = p => (p.precoDe?`<s class="de">${brl(p.precoDe)}</s> `:"")+brl(p.preco);
+const precoTxt = p => (p.aPartir?"a partir de ":"")+brl(p.preco);
+const precoHTML = p => (p.precoDe?`<s class="de">${brl(p.precoDe)}</s> `:"")+(p.aPartir?`<small class="de" style="opacity:.75">a partir de</small> `:"")+brl(p.preco);
 const brl = v => v==null ? "a combinar" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:0});
 const cats = ["Tudo","Pronta entrega","Bordado","Macramê"];
 let filtro="Tudo";
@@ -640,7 +644,7 @@ function renderSacola(){
   else $("itens").innerHTML=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);return `
     <div class="item">
       <div class="mini" style="background:${p.fundo}">${arte(p)}</div>
-      <div><b>${p.nome}</b><small>${brl(p.preco)}${p.esgotado?" · encomenda":""}</small></div>
+      <div><b>${p.nome}</b><small>${precoTxt(p)}${p.esgotado?" · encomenda":""}</small></div>
       <div class="qtd"><button data-menos="${id}">−</button><span>${sacola[id]}</span><button data-mais="${id}">+</button></div>
     </div>`;}).join("");
   const tot=ids.reduce((s,id)=>{const p=PRODUTOS.find(x=>x.id===id);return s+(p.preco||0)*sacola[id];},0);
@@ -656,7 +660,7 @@ $("abrirSacola").addEventListener("click",()=>{renderSacola();$("sacola").classL
 $("mAdd").addEventListener("click",()=>{addSacola(atual.id);fecharTudo();});
 
 function montarMensagem(ids){
-  const linhas=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);const q=sacola[id]||1;return `• ${q}x ${p.nome} (${brl(p.preco)})${p.esgotado?" — sob encomenda":""}`;});
+  const linhas=ids.map(id=>{const p=PRODUTOS.find(x=>x.id===id);const q=sacola[id]||1;return `• ${q}x ${p.nome} (${precoTxt(p)})${p.esgotado?" — sob encomenda":""}`;});
   return `Oi, Lívia! Vim pelo site e quero fechar esse pedido:\n${linhas.join("\n")}\n\nMe passa o frete e como pago? 🧡`;
 }
 async function mandarDM(texto){
@@ -672,7 +676,7 @@ $("fecharPedido").addEventListener("click",()=>{
   mandarDM(montarMensagem(ids));
 });
 $("mDireto").addEventListener("click",()=>{
-  const p=atual;mandarDM(`Oi, Lívia! Vim pelo site e me apaixonei pela peça “${p.nome}” (${brl(p.preco)})${p.esgotado?" — sei que esgotou, dá pra fazer sob encomenda?":". Ainda tem?"} 🧡`);
+  const p=atual;mandarDM(`Oi, Lívia! Vim pelo site e me apaixonei pela peça “${p.nome}” (${precoTxt(p)})${p.esgotado?" — sei que esgotou, dá pra fazer sob encomenda?":". Ainda tem?"} 🧡`);
 });
 
 let tt;function toast(t){$("toast").textContent=t;$("toast").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("toast").classList.remove("on"),2800);}
