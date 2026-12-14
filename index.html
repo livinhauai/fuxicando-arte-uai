@@ -115,6 +115,10 @@ section{padding:96px 0}
 .card-info h3{font-size:1.45rem;font-weight:700}
 .card-info small{opacity:.75}
 .preco .de{font-size:.72em;font-weight:500;opacity:.6;color:var(--marrom)}
+.thumbs{position:absolute;left:14px;bottom:14px;display:flex;gap:8px;z-index:2}
+.thumb{width:58px;height:58px;padding:0;border:2px solid var(--creme);border-radius:10px;overflow:hidden;opacity:.7;background:none;box-shadow:2px 2px 0 var(--marrom)}
+.thumb.on{opacity:1;border-color:var(--mostarda)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .card-pe{display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
 .preco{font-family:"Fraunces",serif;font-weight:800;font-size:1.35rem;color:var(--ferrugem)}
 .ver{font-weight:700;font-size:.9rem;border-bottom:2px solid var(--mostarda)}
@@ -381,6 +385,9 @@ const PRODUTOS = [
   { id:"oxe", nome:"Oxe!", cat:"Bordado", preco:95, precoDe:120, tag:"pronta entrega", fundo:"#3E2418", foto:"oxe.jpg",
     historia:"Time uai ou time oxe? Oxe! em ponto cruz roxo na madeira, pra quem é dos dois times.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
+  { id:"barquinho-amar", nome:"Barquinho (a)mar", cat:"Bordado", preco:55, tag:"pronta entrega", fundo:"#3E2418", foto:"barquinho.jpg", fotos:["barquinho.jpg","barquinho-detalhe.jpg"],
+    historia:"Barquinho de tecido dobrado como origami, com \"(a)mar\" bordado em azul. Amar e mar no mesmo barquinho. Tenho 2 prontinhos!",
+    ficha:{Técnica:"Bordado em tecido cru dobrado", Prazo:"Pronta entrega (2 disponíveis)"} },
   { id:"saudade-azul", nome:"Saudade azul", cat:"Bordado", preco:105, precoDe:135, tag:"pronta entrega", fundo:"#3E2418", foto:"saudade-azul.jpg",
     historia:"A palavra mais brasileira que existe, em ponto cruz azul na madeira.",
     ficha:{Técnica:"Ponto cruz bordado em madeira", Prazo:"Pronta entrega"} },
@@ -566,7 +573,7 @@ let atual=null;
 function abrirModal(id){
   atual=PRODUTOS.find(p=>p.id===id);
   $("mImg").style.background=atual.fundo;
-  $("mImg").innerHTML=arte(atual);
+  $("mImg").innerHTML=arte(atual)+(atual.fotos?`<div class="thumbs">${atual.fotos.map((f,i)=>`<button class="thumb${i?"":" on"}" data-f="${f}" aria-label="Ver foto ${i+1}"><img src="${f}" alt=""></button>`).join("")}</div>`:"");
   $("mTag").textContent=atual.esgotado?"esgotou · faço sob encomenda":atual.cat;
   $("mNome").textContent=atual.nome;
   $("mPreco").innerHTML=precoHTML(atual);
@@ -575,6 +582,7 @@ function abrirModal(id){
   $("mAdd").textContent=atual.esgotado||atual.preco==null?"Pôr na sacolinha (encomenda)":"Pôr na sacolinha";
   $("modal").classList.add("on");$("veu").classList.add("on");
 }
+$("mImg").addEventListener("click",e=>{const t=e.target.closest(".thumb");if(!t)return;$("mImg").querySelector(".foto-peca").src=t.dataset.f;$("mImg").querySelectorAll(".thumb").forEach(b=>b.classList.toggle("on",b===t));});
 function fecharTudo(){$("modal").classList.remove("on");$("sacola").classList.remove("on");$("veu").classList.remove("on");}
 document.querySelectorAll("[data-fechar]").forEach(b=>b.addEventListener("click",fecharTudo));
 $("veu").addEventListener("click",fecharTudo);
