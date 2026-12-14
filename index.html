@@ -458,10 +458,16 @@ const PRODUTOS = [
   { id:"lustre-cru", nome:"Lustre Cru", cat:"Macramê", preco:265, tag:"sob encomenda", fundo:"#3E2418", foto:"lustre-cru.jpg",
     historia:"Luz! Luz! Luz! ✨ Uma luz com charme deixa o ambiente ainda mais elegante, né?",
     ficha:{Tamanho:"30 cm de diâmetro × 29 cm de altura", Materiais:"Barbante 24 fios 100% algodão, cor cru", Prazo:"A combinar"} },
+  { id:"paineis", nome:"Painéis de macramê", sub:"Vários modelos, o valor muda conforme o modelo", cat:"Macramê", preco:null, tag:"sob encomenda", fundo:"#3E2418", foto:"painel-cacto.jpg", fotos:["painel-cacto.jpg","painel-amarelo.jpg","painel-coracao.jpg"],
+    historia:"Cacto, coração, trançadinho, do tamanho e da cor que você quiser. Arrasta pro lado pra ver alguns que já fiz! O valor depende do modelo, então me chama que a gente conversa.",
+    ficha:{Modelos:"Vários, dá pra criar um do seu jeito", Cores:"Você escolhe", Prazo:"A combinar"} },
+  { id:"porta-violao", nome:"Porta-violão de macramê", sub:"Pra pendurar o violão na parede", cat:"Macramê", preco:120, tag:"sob encomenda", fundo:"#3E2418", foto:"porta-violao.jpg", fotos:["porta-violao.jpg","porta-violao-detalhe.jpg"],
+    historia:"Pro violão sair do canto e virar enfeite na parede! Arrasta pro lado pra ver os nós de pertinho.",
+    ficha:{Uso:"Pendura o violão na parede", Cores:"Você escolhe", Prazo:"A combinar"} },
   { id:"uai-frances", nome:"Uai em nó francês", cat:"Bordado", preco:175, tag:"sob encomenda", fundo:"#3E2418", foto:"uai-frances.jpg",
     historia:"E essas cores?! E esse degradê?! E essa textura?! Aôôô trem bunito, sô! Todo em nó francês, no degradê que você escolher.",
     ficha:{Tamanho:"Bastidor de madeira de 16 cm", Técnica:"Nó francês em degradê", Prazo:"A combinar"} },
-  { id:"folha-seca", nome:"Bordado em folha seca", cat:"Bordado", preco:170, aPartir:true, tag:"sob encomenda", fundo:"#3E2418", foto:"sante.jpg",
+  { id:"folha-seca", nome:"Bordado em folha seca", sub:"Emoldurado em A4", cat:"Bordado", preco:170, aPartir:true, tag:"sob encomenda", fundo:"#3E2418", foto:"folha-seca.jpg", fotos:["folha-seca.jpg","sante.jpg"],
     historia:"Uma folha seca que vira bordado e vai pra moldura. Geralmente é uma frase curtinha, mas dá pra bordar desenho também, igual esse Santê, o Viaduto Santa Tereza aqui de BH. O valor muda conforme o que for bordado.",
     ficha:{Acabamento:"Emoldurado em moldura A4", Técnica:"Bordado livre em folha seca", Prazo:"A combinar"} },
   { id:"retrato", nome:"Retrato bordado", cat:"Bordado", preco:null, tag:"sob encomenda", fundo:"#3E2418", foto:"retrato.jpg",
@@ -597,7 +603,7 @@ function renderGrade(){
       </div>
       <div class="card-info">
         <h3>${p.nome}</h3>
-        <small>${(p.ficha.Tamanho&&p.ficha.Tamanho!=="A combinar")?p.ficha.Tamanho:p.ficha.Técnica}</small>
+        <small>${p.sub||((p.ficha.Tamanho&&p.ficha.Tamanho!=="A combinar")?p.ficha.Tamanho:p.ficha.Técnica)||""}</small>
         <div class="card-pe"><span class="preco">${precoHTML(p)}</span><span class="ver">quero ver →</span></div>
       </div>
     </button>`).join("");
