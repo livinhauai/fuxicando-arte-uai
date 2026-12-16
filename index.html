@@ -35,6 +35,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,72px)}
+@media (hover:none) and (pointer:coarse){html{scroll-snap-type:y proximity}body>section,footer{scroll-snap-align:start}}
 body{
   font-family:"DM Sans",system-ui,sans-serif;
   color:var(--marrom);
@@ -714,10 +715,6 @@ renderSacola();
     trava=true; scrollTo({top:alvo,behavior:"smooth"}); setTimeout(()=>trava=false,750);
   }
   addEventListener("wheel",e=>{ if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||livre(e.target)) return; e.preventDefault(); if(Math.abs(e.deltaY)>4) vai(Math.sign(e.deltaY)); },{passive:false});
-  let y0=null,x0=0;
-  addEventListener("touchstart",e=>{ if(e.touches.length>1||livre(e.target)){y0=null;return;} y0=e.touches[0].clientY;x0=e.touches[0].clientX; },{passive:true});
-  addEventListener("touchmove",e=>{ if(y0===null) return; const dy=y0-e.touches[0].clientY, dx=x0-e.touches[0].clientX; if(Math.abs(dx)>Math.abs(dy)){y0=null;return;} e.preventDefault(); },{passive:false});
-  addEventListener("touchend",e=>{ if(y0===null) return; const dy=y0-e.changedTouches[0].clientY; y0=null; if(Math.abs(dy)>35) vai(Math.sign(dy)); });
   addEventListener("keydown",e=>{ if(livre(document.activeElement)) return; if(["PageDown"," ","ArrowDown"].includes(e.key)&&!e.target.matches("input,textarea")){e.preventDefault();vai(1);} if(["PageUp","ArrowUp"].includes(e.key)){e.preventDefault();vai(-1);} });
 })();
 $("btnEncomenda").addEventListener("click",()=>ga("chamar_dm",{origem:"encomenda"}));
