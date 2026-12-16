@@ -576,8 +576,10 @@ const arte = p => p.foto ? `<img class="foto-peca" src="${p.foto}" alt="${p.nome
   document.getElementById("listrasHero").innerHTML=s;
   document.getElementById("heroBastidor").innerHTML=ARTES.andorinhasBordadas();
   document.getElementById("encomendaArte").innerHTML=`<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-    ${[C.most,C.lar,C.creme,C.azul,C.marrom].map((c,i)=>`<circle cx="200" cy="420" r="${380-i*62}" fill="${c}" stroke="${C.marrom}" stroke-width="2"/>`).join("")}
-    <text x="200" y="120" text-anchor="middle" font-family="Shrikhand" font-size="46" fill="${C.creme}" stroke="${C.marrom}" stroke-width="2">feito pra você</text>
+    <rect width="400" height="400" fill="${C.creme}"/>
+    ${[C.marrom,C.ferr,C.lar,C.most,C.creme,C.verde,C.azul].map((c,i)=>{const y=-30+i*70;return `<path d="M-40 ${y} C 60 ${y-60}, 140 ${y+60}, 220 ${y} S 380 ${y-60}, 460 ${y} L 460 ${y+70} C 380 ${y+10}, 300 ${y+130}, 220 ${y+70} C 140 ${y+130}, 60 ${y+10}, -40 ${y+70} Z" fill="${c}" stroke="${C.marrom}" stroke-width="2"/>`;}).join("")}
+    <rect x="55" y="165" width="290" height="62" rx="31" fill="${C.creme}" stroke="${C.marrom}" stroke-width="3"/>
+    <text x="200" y="209" text-anchor="middle" font-family="Shrikhand" font-size="40" fill="${C.ferr}">feito pra você</text>
   </svg>`;
   const frase=["bordado livre","✦","macramê","✦","feito à mão em BH","✦","peças únicas","✦","encomendas abertas","✦"];
   const SIDE_MINI=`<ellipse cx="13" cy="20" rx="8" ry="3.3" transform="rotate(10 13 20)"/><circle cx="7" cy="18.6" r="3.3"/><path d="M4 18 L0.6 19.2 L4.2 20 Z"/><path d="M11 18.6 C15 11 23 5 37 3 C26 8 19 13 15.5 20.5 Z"/><path d="M19 21 C25 21.3 31 22 39.5 24 C31 23.4 26 23.3 21.5 23.4 C26 25.6 31 29 36 34 C29 30 24 26.5 18.6 23.6 Z"/>`;
