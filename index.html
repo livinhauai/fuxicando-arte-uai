@@ -34,7 +34,7 @@
   --sombra:4px 4px 0 var(--marrom);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,72px)}
 body{
   font-family:"DM Sans",system-ui,sans-serif;
   color:var(--marrom);
@@ -698,6 +698,29 @@ $("mDireto").addEventListener("click",()=>{
 
 let tt;function toast(t){$("toast").textContent=t;$("toast").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("toast").classList.remove("on"),2800);}
 renderSacola();
+(function(){const h=document.querySelector("header");const f=()=>document.documentElement.style.setProperty("--hdr",h.offsetHeight+"px");f();addEventListener("resize",f);})();
+/* rolagem por dobras: cada gesto leva pra próxima seção (ou pra próxima tela, nas seções compridas) */
+(function(){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const hdr=()=>document.querySelector("header").offsetHeight;
+  const tops=()=>[...document.querySelectorAll("body>section,footer")].map(s=>Math.round(s.getBoundingClientRect().top+scrollY-hdr())).concat(document.documentElement.scrollHeight-innerHeight).sort((a,b)=>a-b);
+  const livre=t=>!!(document.querySelector("#veu.on")||(t&&t.closest&&t.closest(".sacola,.modal,iframe,textarea,[data-rola-livre]")));
+  let trava=false;
+  function vai(dir){
+    if(trava) return; const y=scrollY, T=tops(), passo=innerHeight-hdr()-70, max=document.documentElement.scrollHeight-innerHeight;
+    let alvo;
+    if(dir>0){const prox=T.find(t=>t>y+8); alvo=prox===undefined?max:(prox-y<=innerHeight*1.15-hdr()?prox:y+passo);}
+    else{const ant=[...T].reverse().find(t=>t<y-8); alvo=ant===undefined?0:(y-ant<=innerHeight*1.15-hdr()?ant:y-passo);}
+    alvo=Math.max(0,Math.min(max,alvo)); if(Math.abs(alvo-y)<2) return;
+    trava=true; scrollTo({top:alvo,behavior:"smooth"}); setTimeout(()=>trava=false,750);
+  }
+  addEventListener("wheel",e=>{ if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||livre(e.target)) return; e.preventDefault(); if(Math.abs(e.deltaY)>4) vai(Math.sign(e.deltaY)); },{passive:false});
+  let y0=null,x0=0;
+  addEventListener("touchstart",e=>{ if(e.touches.length>1||livre(e.target)){y0=null;return;} y0=e.touches[0].clientY;x0=e.touches[0].clientX; },{passive:true});
+  addEventListener("touchmove",e=>{ if(y0===null) return; const dy=y0-e.touches[0].clientY, dx=x0-e.touches[0].clientX; if(Math.abs(dx)>Math.abs(dy)){y0=null;return;} e.preventDefault(); },{passive:false});
+  addEventListener("touchend",e=>{ if(y0===null) return; const dy=y0-e.changedTouches[0].clientY; y0=null; if(Math.abs(dy)>35) vai(Math.sign(dy)); });
+  addEventListener("keydown",e=>{ if(livre(document.activeElement)) return; if(["PageDown"," ","ArrowDown"].includes(e.key)&&!e.target.matches("input,textarea")){e.preventDefault();vai(1);} if(["PageUp","ArrowUp"].includes(e.key)){e.preventDefault();vai(-1);} });
+})();
 $("btnEncomenda").addEventListener("click",()=>ga("chamar_dm",{origem:"encomenda"}));
 document.querySelectorAll('a[href*="instagram.com/fuxicandoarteuai"]').forEach(a=>a.addEventListener("click",()=>ga("ir_instagram")));
 
